@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modal Logic Notation Guide | The Realm of Yusuf</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+  :root { --gold:#b8923a; --gold-light:#e2c26a; --accent:#d4556a; --blood:#9b1c2c; --line:#3a2e18; --text:#bfb69f; --display:'Cinzel',Georgia,serif; }
+  body { margin:0; font-family:'EB Garamond',Georgia,serif; font-size:18px; background:#000; color:#e0d6bd; min-height:100vh; }
+
+  header { position:relative; overflow:hidden; text-align:center; background:linear-gradient(180deg,#000 0%,#0a0204 62%,#2a060c 100%); border-bottom:2px solid var(--gold); }
+  .moon { position:absolute; top:30px; right:10%; width:70px; height:70px; border-radius:50%; background:radial-gradient(circle at 35% 35%,#e9dfc4,#8a7a58); box-shadow:0 0 50px 12px rgba(155,28,44,0.55); opacity:0.9; }
+  .head-text { position:relative; padding:44px 20px 12px; }
+  .crest { color:var(--gold); font-size:18px; letter-spacing:12px; }
+  header h1 { font-family:var(--display); font-weight:900; font-size:30px; color:var(--gold-light); margin:12px 0 8px; letter-spacing:4px; text-shadow:0 0 22px rgba(155,28,44,0.7); }
+  header p { margin:0; font-style:italic; color:#b8ad92; }
+  header svg { display:block; width:100%; height:120px; position:relative; }
+
+  main { max-width:700px; margin:0 auto; padding:10px 16px 40px; }
+  .back { display:inline-block; margin:22px 0 0; color:var(--gold-light); text-decoration:none; font-family:var(--display); font-weight:700; font-size:14px; letter-spacing:2px; border-bottom:1px solid var(--gold); padding-bottom:3px; }
+
+  section { background:#050404; border:1px solid var(--line); border-left:3px solid var(--blood); padding:22px; margin:26px 0; }
+  h2 { font-family:var(--display); color:var(--gold-light); margin:0 0 12px; font-size:20px; letter-spacing:3px; }
+  p { line-height:1.7; color:var(--text); }
+  b { color:var(--gold-light); }
+
+  .note { display:flex; gap:14px; align-items:flex-start; background:#0c0a0a; border:1px solid #2a2218; padding:12px 14px; margin:10px 0; }
+  .sym { flex:0 0 64px; text-align:center; font-family:Georgia,serif; font-size:26px; font-weight:bold; color:var(--accent); padding-top:2px; }
+  .def { line-height:1.6; color:var(--text); font-size:17px; }
+  .def b { color:var(--gold-light); }
+
+  .wrap { overflow-x:auto; }
+  table { width:100%; border-collapse:collapse; font-size:15px; min-width:460px; }
+  th { background:#12070a; color:var(--gold-light); border-bottom:2px solid var(--blood); text-align:left; padding:10px; font-family:var(--display); font-size:13px; letter-spacing:1px; }
+  td { padding:10px; border-bottom:1px solid #2a2218; color:var(--text); }
+  td:first-child { color:var(--accent); font-weight:bold; }
+  td.f { font-family:Georgia,serif; font-size:16px; color:#efe6cf; }
+
+  .example { border-left:3px solid var(--accent); padding:4px 14px; margin:12px 0; background:#0c0a0a; }
+  .example .f { font-family:Georgia,serif; font-size:20px; color:#efe6cf; }
+
+  footer { background:#000; text-align:center; color:#6f675a; font-size:14px; padding:22px; border-top:1px solid var(--line); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="moon"></div>
+  <div class="head-text">
+    <div class="crest">&#9884; &#9876; &#9884;</div>
+    <h1>MODAL LOGIC NOTATION GUIDE</h1>
+    <p>Philosophy Project: symbols and what they mean</p>
+  </div>
+  <svg viewBox="0 -30 800 150" preserveAspectRatio="xMidYMax slice" fill="#030202" aria-hidden="true">
+    <rect x="0" y="104" width="800" height="16"/>
+    <rect x="60" y="62" width="30" height="58"/><polygon points="56,62 75,26 94,62"/>
+    <rect x="120" y="80" width="110" height="40"/>
+    <rect x="120" y="72" width="10" height="8"/><rect x="142" y="72" width="10" height="8"/><rect x="164" y="72" width="10" height="8"/><rect x="186" y="72" width="10" height="8"/><rect x="208" y="72" width="10" height="8"/>
+    <rect x="250" y="40" width="36" height="80"/><polygon points="246,40 268,-4 290,40"/>
+    <rect x="320" y="50" width="160" height="70"/>
+    <rect x="320" y="42" width="10" height="8"/><rect x="344" y="42" width="10" height="8"/><rect x="368" y="42" width="10" height="8"/><rect x="422" y="42" width="10" height="8"/><rect x="446" y="42" width="10" height="8"/><rect x="470" y="42" width="10" height="8"/>
+    <rect x="380" y="6" width="40" height="52"/><polygon points="374,6 400,-30 426,6"/>
+    <rect x="514" y="40" width="36" height="80"/><polygon points="510,40 532,-4 554,40"/>
+    <rect x="570" y="80" width="110" height="40"/>
+    <rect x="570" y="72" width="10" height="8"/><rect x="592" y="72" width="10" height="8"/><rect x="614" y="72" width="10" height="8"/><rect x="636" y="72" width="10" height="8"/><rect x="658" y="72" width="10" height="8"/>
+    <rect x="710" y="62" width="30" height="58"/><polygon points="706,62 725,26 744,62"/>
+  </svg>
+</header>
+
+<main>
+  <a class="back" href="portofolio3.html">← BACK TO PORTFOLIO</a>
+
+  <section>
+    <h2>WHAT IS MODAL LOGIC?</h2>
+    <p>Modal logic extends ordinary logic with operators that talk about <b>necessity</b> and <b>possibility</b>. It lets us say not only that something is true, but that it <i>must</i> be true or <i>could</i> be true.</p>
+  </section>
+
+  <section>
+    <h2>1. BASIC LOGICAL SYMBOLS</h2>
+    <div class="note"><div class="sym">¬</div><div class="def"><b>Negation (not).</b> ¬p is true when p is false.</div></div>
+    <div class="note"><div class="sym">∧</div><div class="def"><b>Conjunction (and).</b> p ∧ q is true when both p and q are true.</div></div>
+    <div class="note"><div class="sym">∨</div><div class="def"><b>Disjunction (or).</b> p ∨ q is true when at least one of them is true.</div></div>
+    <div class="note"><div class="sym">→</div><div class="def"><b>Implication (if...then).</b> p → q is false only when p is true and q is false.</div></div>
+    <div class="note"><div class="sym">↔</div><div class="def"><b>Biconditional (if and only if).</b> p ↔ q is true when p and q have the same truth value.</div></div>
+  </section>
+
+  <section>
+    <h2>2. MODAL OPERATORS</h2>
+    <div class="note"><div class="sym">□</div><div class="def"><b>Necessity.</b> □p reads "necessarily p": p is true in every possible world accessible from here.</div></div>
+    <div class="note"><div class="sym">◇</div><div class="def"><b>Possibility.</b> ◇p reads "possibly p": p is true in at least one accessible world.</div></div>
+    <div class="example">
+      <b>Duality:</b>
+      <div class="f">◇p ≡ ¬□¬p &nbsp;&nbsp; □p ≡ ¬◇¬p</div>
+      <p style="margin:6px 0">"Possibly p" means "it is not necessary that not-p".</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>3. POSSIBLE-WORLD SEMANTICS</h2>
+    <div class="note"><div class="sym">W</div><div class="def"><b>Set of worlds.</b> All the possible worlds (situations) in a model.</div></div>
+    <div class="note"><div class="sym">R</div><div class="def"><b>Accessibility relation.</b> wRv means world v is accessible (possible) from world w.</div></div>
+    <div class="note"><div class="sym">M</div><div class="def"><b>Model.</b> A structure M = (W, R, V), where V says which atomic sentences are true in which worlds.</div></div>
+    <div class="note"><div class="sym">⊨</div><div class="def"><b>Satisfaction / validity.</b> M, w ⊨ p means p is true at world w in model M. ⊨ p alone means p is valid (true in all models).</div></div>
+    <div class="note"><div class="sym">⊢</div><div class="def"><b>Provability.</b> ⊢ p means p can be proved from the axioms of a system.</div></div>
+  </section>
+
+  <section>
+    <h2>4. COMMON AXIOMS</h2>
+    <div class="wrap">
+      <table>
+        <tr><th>Name</th><th>Formula</th><th>Meaning</th><th>R is...</th></tr>
+        <tr><td>K</td><td class="f">□(p → q) → (□p → □q)</td><td>Necessity distributes over implication</td><td>any relation</td></tr>
+        <tr><td>T</td><td class="f">□p → p</td><td>What is necessary is true</td><td>reflexive</td></tr>
+        <tr><td>D</td><td class="f">□p → ◇p</td><td>What is necessary is possible</td><td>serial</td></tr>
+        <tr><td>4</td><td class="f">□p → □□p</td><td>Necessity is itself necessary</td><td>transitive</td></tr>
+        <tr><td>B</td><td class="f">p → □◇p</td><td>What is true is necessarily possible</td><td>symmetric</td></tr>
+        <tr><td>5</td><td class="f">◇p → □◇p</td><td>What is possible is necessarily possible</td><td>euclidean</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>5. WELL-KNOWN SYSTEMS</h2>
+    <div class="note"><div class="sym">K</div><div class="def"><b>System K.</b> The basic modal logic with only axiom K.</div></div>
+    <div class="note"><div class="sym">T</div><div class="def"><b>System T.</b> K plus axiom T.</div></div>
+    <div class="note"><div class="sym">S4</div><div class="def"><b>System S4.</b> K, T, and 4. Accessibility is reflexive and transitive.</div></div>
+    <div class="note"><div class="sym">S5</div><div class="def"><b>System S5.</b> K, T, and 5. Accessibility is an equivalence relation, so every world sees every other world.</div></div>
+  </section>
+
+  <section>
+    <h2>6. READING EXAMPLES</h2>
+    <div class="example"><div class="f">◇p ∧ ¬p</div><p style="margin:6px 0">"p is possible, but it is not actually true."</p></div>
+    <div class="example"><div class="f">□(p → q)</div><p style="margin:6px 0">"Necessarily, if p then q."</p></div>
+    <div class="example"><div class="f">¬□p → ◇¬p</div><p style="margin:6px 0">"If p is not necessary, then not-p is possible."</p></div>
+  </section>
+</main>
+
+<footer>&#9884; &copy; 2026 Yusuf Aulia Aji Saputra &#9884;</footer>
+</body>
+</html>

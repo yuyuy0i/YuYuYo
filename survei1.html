@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Study Habits Survey | The Realm of Yusuf</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+  :root { --gold:#b8923a; --gold-light:#e2c26a; --accent:#c3c9d6; --steel:#8c93a0; --line:#3a2e18; --text:#bfb69f; --display:'Cinzel',Georgia,serif; }
+  body { margin:0; font-family:'EB Garamond',Georgia,serif; font-size:18px; background:#000; color:#e0d6bd; min-height:100vh; }
+
+  header { position:relative; overflow:hidden; text-align:center; background:linear-gradient(180deg,#000 0%,#0a0204 62%,#2a060c 100%); border-bottom:2px solid var(--gold); }
+  .moon { position:absolute; top:30px; right:10%; width:70px; height:70px; border-radius:50%; background:radial-gradient(circle at 35% 35%,#e9dfc4,#8a7a58); box-shadow:0 0 50px 12px rgba(155,28,44,0.55); opacity:0.9; }
+  .head-text { position:relative; padding:44px 20px 12px; }
+  .crest { color:var(--gold); font-size:18px; letter-spacing:12px; }
+  header h1 { font-family:var(--display); font-weight:900; font-size:30px; color:var(--gold-light); margin:12px 0 8px; letter-spacing:4px; text-shadow:0 0 22px rgba(155,28,44,0.7); }
+  header p { margin:0; font-style:italic; color:#b8ad92; }
+  header svg { display:block; width:100%; height:120px; position:relative; }
+
+  main { max-width:700px; margin:0 auto; padding:10px 16px 40px; }
+  .back { display:inline-block; margin:22px 0 0; color:var(--gold-light); text-decoration:none; font-family:var(--display); font-weight:700; font-size:14px; letter-spacing:2px; border-bottom:1px solid var(--gold); padding-bottom:3px; }
+
+  section { background:#050404; border:1px solid var(--line); border-left:3px solid var(--steel); padding:22px; margin:26px 0; }
+  h2 { font-family:var(--display); color:var(--gold-light); margin:0 0 12px; font-size:20px; letter-spacing:3px; }
+  p, li { line-height:1.7; color:var(--text); }
+
+  .stats { display:flex; gap:10px; flex-wrap:wrap; }
+  .stat { flex:1 1 90px; background:#0c0a0a; border:1px solid #2a2218; border-top:2px solid var(--gold); text-align:center; padding:14px 6px; }
+  .stat b { display:block; font-family:var(--display); font-size:26px; color:var(--gold-light); }
+  .stat span { font-size:14px; color:#8f8672; font-style:italic; }
+
+  .bar { margin:14px 0; }
+  .bar .label { display:flex; justify-content:space-between; font-size:16px; color:var(--text); margin-bottom:5px; }
+  .track { background:#000; border:1px solid #2a2218; height:10px; }
+  .fill { background:linear-gradient(90deg,#000,var(--gold),var(--gold-light)); height:10px; }
+
+  .wrap { overflow-x:auto; }
+  table { width:100%; border-collapse:collapse; font-size:16px; }
+  th { background:#12070a; color:var(--gold-light); border-bottom:2px solid var(--steel); text-align:left; padding:10px; font-family:var(--display); font-size:13px; letter-spacing:1px; }
+  td { padding:10px; border-bottom:1px solid #2a2218; color:var(--text); }
+  td b { color:var(--gold-light); }
+  .note { font-size:15px; color:#8f8672; font-style:italic; }
+
+  footer { background:#000; text-align:center; color:#6f675a; font-size:14px; padding:22px; border-top:1px solid var(--line); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="moon"></div>
+  <div class="head-text">
+    <div class="crest">&#9884; &#9876; &#9884;</div>
+    <h1>STUDY HABITS SURVEY</h1>
+    <p>Mathematics Project: data, charts, and conclusions</p>
+  </div>
+  <svg viewBox="0 -30 800 150" preserveAspectRatio="xMidYMax slice" fill="#030202" aria-hidden="true">
+    <rect x="0" y="104" width="800" height="16"/>
+    <rect x="60" y="62" width="30" height="58"/><polygon points="56,62 75,26 94,62"/>
+    <rect x="120" y="80" width="110" height="40"/>
+    <rect x="120" y="72" width="10" height="8"/><rect x="142" y="72" width="10" height="8"/><rect x="164" y="72" width="10" height="8"/><rect x="186" y="72" width="10" height="8"/><rect x="208" y="72" width="10" height="8"/>
+    <rect x="250" y="40" width="36" height="80"/><polygon points="246,40 268,-4 290,40"/>
+    <rect x="320" y="50" width="160" height="70"/>
+    <rect x="320" y="42" width="10" height="8"/><rect x="344" y="42" width="10" height="8"/><rect x="368" y="42" width="10" height="8"/><rect x="422" y="42" width="10" height="8"/><rect x="446" y="42" width="10" height="8"/><rect x="470" y="42" width="10" height="8"/>
+    <rect x="380" y="6" width="40" height="52"/><polygon points="374,6 400,-30 426,6"/>
+    <rect x="514" y="40" width="36" height="80"/><polygon points="510,40 532,-4 554,40"/>
+    <rect x="570" y="80" width="110" height="40"/>
+    <rect x="570" y="72" width="10" height="8"/><rect x="592" y="72" width="10" height="8"/><rect x="614" y="72" width="10" height="8"/><rect x="636" y="72" width="10" height="8"/><rect x="658" y="72" width="10" height="8"/>
+    <rect x="710" y="62" width="30" height="58"/><polygon points="706,62 725,26 744,62"/>
+  </svg>
+</header>
+
+<main>
+  <a class="back" href="portofolio3.html">← BACK TO PORTFOLIO</a>
+
+  <section>
+    <h2>GOAL</h2>
+    <p>To find out how much my classmates study each day and when they prefer to study, then present the data in tables and charts and draw simple conclusions.</p>
+    <p class="note">Method: a short questionnaire given to 25 classmates. The numbers below are sample data.</p>
+  </section>
+
+  <section>
+    <h2>SUMMARY</h2>
+    <div class="stats">
+      <div class="stat"><b>25</b><span>Respondents</span></div>
+      <div class="stat"><b>2</b><span>Questions</span></div>
+      <div class="stat"><b>40%</b><span>Study 2–3 hours</span></div>
+      <div class="stat"><b>48%</b><span>Study at night</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>QUESTION 1: STUDY TIME PER DAY</h2>
+    <div class="bar"><div class="label"><span>Less than 1 hour</span><span>2 (8%)</span></div><div class="track"><div class="fill" style="width:8%"></div></div></div>
+    <div class="bar"><div class="label"><span>1–2 hours</span><span>8 (32%)</span></div><div class="track"><div class="fill" style="width:32%"></div></div></div>
+    <div class="bar"><div class="label"><span>2–3 hours</span><span>10 (40%)</span></div><div class="track"><div class="fill" style="width:40%"></div></div></div>
+    <div class="bar"><div class="label"><span>More than 3 hours</span><span>5 (20%)</span></div><div class="track"><div class="fill" style="width:20%"></div></div></div>
+  </section>
+
+  <section>
+    <h2>QUESTION 2: PREFERRED STUDY TIME</h2>
+    <div class="wrap">
+      <table>
+        <tr><th>Time</th><th>Students</th><th>Percentage</th></tr>
+        <tr><td>Morning</td><td>5</td><td>20%</td></tr>
+        <tr><td>Afternoon</td><td>8</td><td>32%</td></tr>
+        <tr><td>Night</td><td>12</td><td>48%</td></tr>
+        <tr><td><b>Total</b></td><td><b>25</b></td><td><b>100%</b></td></tr>
+      </table>
+    </div>
+    <p class="note">Percentage = (students ÷ total students) × 100%. Example: 12 ÷ 25 × 100% = 48%.</p>
+  </section>
+
+  <section>
+    <h2>CONCLUSION</h2>
+    <ul>
+      <li>Most classmates (40%) study 2–3 hours a day.</li>
+      <li>Only 8% study less than an hour.</li>
+      <li>Nearly half prefer to study at night, and the least popular time is the morning.</li>
+    </ul>
+    <p>Overall, most students in my class study regularly, and a small group could benefit from setting a daily routine.</p>
+  </section>
+</main>
+
+<footer>&#9884; &copy; 2026 Yusuf Aulia Aji Saputra &#9884;</footer>
+</body>
+</html>

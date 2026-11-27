@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personal Portfolio Website | The Realm of Yusuf</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+  :root { --gold:#b8923a; --gold-light:#e2c26a; --blood:#9b1c2c; --line:#3a2e18; --text:#bfb69f; --display:'Cinzel',Georgia,serif; }
+  body { margin:0; font-family:'EB Garamond',Georgia,serif; font-size:18px; background:#000; color:#e0d6bd; min-height:100vh; }
+
+  header { position:relative; overflow:hidden; text-align:center; background:linear-gradient(180deg,#000 0%,#0a0204 62%,#2a060c 100%); border-bottom:2px solid var(--gold); }
+  .moon { position:absolute; top:30px; right:10%; width:70px; height:70px; border-radius:50%; background:radial-gradient(circle at 35% 35%,#e9dfc4,#8a7a58); box-shadow:0 0 50px 12px rgba(155,28,44,0.55); opacity:0.9; }
+  .head-text { position:relative; padding:44px 20px 12px; }
+  .crest { color:var(--gold); font-size:18px; letter-spacing:12px; }
+  header h1 { font-family:var(--display); font-weight:900; font-size:30px; color:var(--gold-light); margin:12px 0 8px; letter-spacing:4px; text-shadow:0 0 22px rgba(155,28,44,0.7); }
+  header p { margin:0; font-style:italic; color:#b8ad92; }
+  header svg { display:block; width:100%; height:120px; position:relative; }
+
+  main { max-width:700px; margin:0 auto; padding:10px 16px 40px; }
+  .back { display:inline-block; margin:22px 0 0; color:var(--gold-light); text-decoration:none; font-family:var(--display); font-weight:700; font-size:14px; letter-spacing:2px; border-bottom:1px solid var(--gold); padding-bottom:3px; }
+
+  section { background:#050404; border:1px solid var(--line); border-left:3px solid var(--gold); padding:22px; margin:26px 0; }
+  h2 { font-family:var(--display); color:var(--gold-light); margin:0 0 12px; font-size:20px; letter-spacing:3px; }
+  p, li { line-height:1.7; color:var(--text); }
+  b { color:var(--gold-light); }
+
+  .chips span { display:inline-block; background:#000; border:1px solid var(--gold); color:var(--gold-light); padding:5px 12px; margin:4px 4px 4px 0; font-family:var(--display); font-size:12px; font-weight:700; letter-spacing:1px; }
+
+  pre { background:#000; border:1px solid var(--line); border-top:2px solid var(--blood); padding:14px; overflow-x:auto; color:var(--gold-light); font-size:13px; line-height:1.6; }
+
+  .step { display:flex; gap:14px; margin:16px 0; align-items:flex-start; }
+  .num { flex:0 0 34px; height:34px; border:1px solid var(--gold); background:#000; color:var(--gold-light); font-family:var(--display); font-weight:700; text-align:center; line-height:34px; transform:rotate(45deg); margin-top:2px; }
+  .num i { display:block; transform:rotate(-45deg); font-style:normal; }
+
+  footer { background:#000; text-align:center; color:#6f675a; font-size:14px; padding:22px; border-top:1px solid var(--line); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="moon"></div>
+  <div class="head-text">
+    <div class="crest">&#9884; &#9876; &#9884;</div>
+    <h1>PERSONAL PORTFOLIO WEBSITE</h1>
+    <p>Computer Science Project</p>
+  </div>
+  <svg viewBox="0 -30 800 150" preserveAspectRatio="xMidYMax slice" fill="#030202" aria-hidden="true">
+    <rect x="0" y="104" width="800" height="16"/>
+    <rect x="60" y="62" width="30" height="58"/><polygon points="56,62 75,26 94,62"/>
+    <rect x="120" y="80" width="110" height="40"/>
+    <rect x="120" y="72" width="10" height="8"/><rect x="142" y="72" width="10" height="8"/><rect x="164" y="72" width="10" height="8"/><rect x="186" y="72" width="10" height="8"/><rect x="208" y="72" width="10" height="8"/>
+    <rect x="250" y="40" width="36" height="80"/><polygon points="246,40 268,-4 290,40"/>
+    <rect x="320" y="50" width="160" height="70"/>
+    <rect x="320" y="42" width="10" height="8"/><rect x="344" y="42" width="10" height="8"/><rect x="368" y="42" width="10" height="8"/><rect x="422" y="42" width="10" height="8"/><rect x="446" y="42" width="10" height="8"/><rect x="470" y="42" width="10" height="8"/>
+    <rect x="380" y="6" width="40" height="52"/><polygon points="374,6 400,-30 426,6"/>
+    <rect x="514" y="40" width="36" height="80"/><polygon points="510,40 532,-4 554,40"/>
+    <rect x="570" y="80" width="110" height="40"/>
+    <rect x="570" y="72" width="10" height="8"/><rect x="592" y="72" width="10" height="8"/><rect x="614" y="72" width="10" height="8"/><rect x="636" y="72" width="10" height="8"/><rect x="658" y="72" width="10" height="8"/>
+    <rect x="710" y="62" width="30" height="58"/><polygon points="706,62 725,26 744,62"/>
+  </svg>
+</header>
+
+<main>
+  <a class="back" href="portofolio3.html">← BACK TO PORTFOLIO</a>
+
+  <section>
+    <h2>OVERVIEW</h2>
+    <p>This project is a personal portfolio website that introduces who I am, what I study, and the work I've done in high school. The goal was to learn how a real web page is structured and styled from scratch, without any frameworks.</p>
+  </section>
+
+  <section>
+    <h2>TOOLS AND TECHNOLOGIES</h2>
+    <div class="chips">
+      <span>HTML5</span><span>CSS3</span><span>Inline Styling</span><span>Responsive Design</span><span>Acode Editor</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>MAIN FEATURES</h2>
+    <ul>
+      <li>Profile section with photo and short bio</li>
+      <li>Academic skills with progress bars</li>
+      <li>Project cards, each color-coded by subject</li>
+      <li>Contact buttons for WhatsApp, Instagram, and Email</li>
+      <li>Dark theme that works on phone screens</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>CODE EXAMPLE</h2>
+    <p>A progress bar is built from two nested <b>div</b> elements. The outer one is the track, the inner one is the filled part:</p>
+<pre>&lt;div style="background:#333; height:10px;"&gt;
+  &lt;div style="background:#22d3ee;
+              width:85%; height:10px;"&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</pre>
+  </section>
+
+  <section>
+    <h2>HOW I BUILT IT</h2>
+    <div class="step"><div class="num"><i>1</i></div><p style="margin:0">Planned the sections: header, profile, skills, projects, contact.</p></div>
+    <div class="step"><div class="num"><i>2</i></div><p style="margin:0">Wrote the HTML structure with semantic tags like header, section, and footer.</p></div>
+    <div class="step"><div class="num"><i>3</i></div><p style="margin:0">Styled each section with CSS and picked a color for each subject.</p></div>
+    <div class="step"><div class="num"><i>4</i></div><p style="margin:0">Tested on a phone and fixed spacing and link problems.</p></div>
+  </section>
+
+  <section>
+    <h2>WHAT I LEARNED</h2>
+    <p>I learned how the box model works, how to use flexbox and gradients, and why links can behave differently inside in-app browsers like Instagram's. The most useful lesson was to test on a real phone, not just in the editor.</p>
+  </section>
+</main>
+
+<footer>&#9884; &copy; 2026 Yusuf Aulia Aji Saputra &#9884;</footer>
+</body>
+</html>
